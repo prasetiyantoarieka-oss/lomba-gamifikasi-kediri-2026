@@ -1,0 +1,26 @@
+# Dependency
+node_modules/
+
+# Environment (JANGAN diupload ke GitHub!)
+.env
+
+# Log files
+*.log
+err.log
+out.log
+
+# Upload files (Railway pakai cloud storage terpisah)
+uploads/*
+!uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MAMP / PHP files (tidak dipakai di Railway)
+*.php
+.htaccess
+netlify.toml
+
+# Scratch/temp
+*.ps1
